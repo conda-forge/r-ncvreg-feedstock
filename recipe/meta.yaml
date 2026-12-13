@@ -3,7 +3,7 @@
 
 package:
   name: r-ncvreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 354ec5c7166ae0b166878b4609fafe4542e2be4f8df936671243d5a8be092145
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
